@@ -1,1 +1,1 @@
-print('konnnitiha')
+print('ma-ji')
